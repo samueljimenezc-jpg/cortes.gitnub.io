@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="semanticas.css">
+  <title>Tienda de Ropa Online</title>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <h1>Tienda Streetwear</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Productos</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+ <main>
+    <section aria-labelledby="productos-destacados">
+      <h2 id="productos-destacados">Productos Destacados</h2>
+      
+      <article>
+        <h3>Baggy de cuero</h3>
+        <figure>
+          <img src="baggy-negro.jpg" alt="Baggy negro estilo streetwear">
+          <figcaption>Ideal para un look urbano.</figcaption>
+        </figure>
+      </article>
+
+      <article>
+        <h3>Jacket de cuero</h3>
+        <figure>
+          <img src="jacket-cuero.jpg" alt="Jacket de cuero ">
+          <figcaption>Perfecta para un look moderno y atrevido.</figcaption>
+        </figure>
+      </article>
+    </section>
+    <article>
+      <header>
+        <h2>Datos de Moda</h2>
+      </header>
+      <p>
+        En los ultimos años la estetica oscura ha sido tendencia bajo la influencia de playboi carti 
+      </p>
+      <footer>
+        <p>Autor: Equipo Tienda Streetwear</p>
+      </footer>
+    </article>
+    <aside>
+      <h2>Filtros</h2>
+      <form>
+        <label for="categoria">Categoría:</label>
+        <select id="categoria" name="categoria">
+          <option value="camisas">Camisas</option>
+          <option value="vestidos">Pantalones</option>
+          <option value="chaquetas">Jackets</option>
+        </select>
+
+        <label for="talla">Talla:</label>
+        <select id="talla" name="talla">
+          <option value="s">S</option>
+          <option value="m">M</option>
+          <option value="l">L</option>
+        </select>
+
+        <label for="precio">Precio máximo:</label>
+        <input type="number" id="precio" name="precio" min="0">
+
+        <button type="submit">Aplicar filtros</button>
+      </form>
+    </aside>
+  </main>
+  <footer>
+    <p>&copy; 2026 Tienda Streetwear. Todos los derechos reservados.</p>
+    <nav>
+      <ul>
+        <li><a href="#">Política de privacidad</a></li>
+        <li><a href="#">Términos de uso</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>
